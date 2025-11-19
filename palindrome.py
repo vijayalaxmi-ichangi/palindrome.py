@@ -1,4 +1,4 @@
-string = input("Enter a string:")
+string = ("GADAG")
 cleaned = string.replace("","").lower()
 if cleaned == cleaned[: : -1]:
     print("It is a palindrome.")
